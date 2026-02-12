@@ -1,0 +1,12 @@
+[project]
+name = "cmop-observer"
+version = "0.1.0"
+description = "CMOP Observer Agent for MEDEVAC"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "ollama>=0.6.1",
+]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

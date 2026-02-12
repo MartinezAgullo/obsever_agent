@@ -1,0 +1,65 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+cmop_observer.egg-info
+
+# --- uv & Environments ---
+# uv uses .venv by default. 
+# We ignore the environment but KEEP the lockfile (uv.lock is already in your tree)
+.venv/
+venv/
+ENV/
+
+# --- macOS (Specifically for your MacBook Pro) ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# --- AI & LLM Specific ---
+# Ignore local model weights if you download them via Ollama or others locally
+*.bin
+*.gguf
+*.onnx
+
+# --- Environment Variables & Secrets ---
+# Crucial for API keys (Ollama, local API, etc.)
+.env
+.env.local
+.env.*.local
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs & Traceability ---
+# If you implement structlog or file-based tracing as discussed
+*.log
+logs/
+.opentelemetry/
